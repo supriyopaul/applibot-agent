@@ -1,0 +1,72 @@
+# ==============================================================================
+# Applibot Agent Configuration Template
+# ==============================================================================
+# Copy this file to `config/config.yaml` or `~/.applibot-agent/config.yaml`
+# and fill in your personal credentials.
+# DO NOT COMMIT `config.yaml` with sensitive keys to version control.
+# ==============================================================================
+
+applibot:
+  # Base URL for Applibot backend. Default: hosted applibot.io
+  api_url: "https://applibot.io"
+  
+  # Your Applibot JWT authentication token.
+  # Obtain this from your Applibot account settings or local dev token.
+  # Can also be provided via the APPLIBOT_TOKEN environment variable.
+  api_token: "YOUR_APPLIBOT_JWT_TOKEN_HERE"
+
+  # Network timeout in seconds
+  timeout_seconds: 30.0
+
+  # Max retry attempts for transient network issues
+  max_retries: 3
+
+  # Cache TTL in seconds for static data (like resume text)
+  cache_ttl_seconds: 3600
+
+  # When true, server-side LLM generate tools (cover letter, EOI, ATS resume,
+  # DM reply, ask, extract meta, match details) are replaced with local "render"
+  # tools that assemble prompt templates for the agent's own LLM to process.
+  # This eliminates Applibot's internal LLM calls and shifts generation to
+  # the agent, reducing API costs and latency. Data-only tools (resume, memory,
+  # history) are always available regardless of this setting.
+  # Can also be set via APPLIBOT_DISABLE_SERVER_GENERATION=true env var.
+  disable_server_generation: false
+
+# Platform Login Credentials
+# Used as fallback when persistent browser sessions are not yet established
+# or cookies have expired.
+platforms:
+  linkedin:
+    email: "your.email@example.com"
+    password: "YOUR_LINKEDIN_PASSWORD_HERE"
+    # When true, the agent pauses for user 2FA/CAPTCHA rather than failing
+    interactive_mfa_fallback: true
+
+  glassdoor:
+    email: "your.email@example.com"
+    password: "YOUR_GLASSDOOR_PASSWORD_HERE"
+
+# Browser & Storage Settings
+browser:
+  # Run browser in headful mode so you can watch live progress
+  headless: false
+
+  # Directory where persistent browser contexts and cookies are stored
+  profiles_dir: "~/.applibot-agent/browser-profiles"
+
+  # Pacing delay in milliseconds between interactions (simulates human typing)
+  typing_delay_ms: 50
+
+# Email Verification (Gmail MCP)
+gmail:
+  # Path to OAuth 2.0 credentials JSON (requires gmail.readonly scope only)
+  oauth_credentials_path: "~/.applibot-agent/gmail-creds.json"
+  
+  # Max time in seconds to wait for an incoming OTP email
+  otp_timeout_seconds: 120
+
+# Job Tracker (optional local CSV kept out of version control)
+tracker:
+  # Copy `job-registry.example.csv` to `job-registry.csv` (gitignored) or point to a local path
+  job_registry_path: "job-registry.csv"

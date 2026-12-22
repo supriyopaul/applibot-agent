@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "applibot": {
+      "command": "python",
+      "args": ["-m", "mcp.applibot", "--config", "config/config.yaml"],
+      "env": {
+        "APPLIBOT_URL": "https://applibot.io"
+      }
+    },
+    "playwright": {
+      "command": "npx",
+      "args": ["@playwright/mcp@latest", "--headless=false"]
+    },
+    "gmail": {
+      "command": "npx",
+      "args": ["@anthropic/gmail-mcp@latest"],
+      "env": {
+        "GMAIL_OAUTH_CREDENTIALS": "~/.applibot-agent/gmail-creds.json"
+      }
+    }
+  }
+}

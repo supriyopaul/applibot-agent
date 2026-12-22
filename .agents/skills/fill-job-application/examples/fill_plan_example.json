@@ -1,0 +1,154 @@
+{
+  "metadata": {
+    "job_url": "https://in.indeed.com/viewjob?jk=abc123",
+    "job_title": "Backend Engineer",
+    "company": "TechCorp India",
+    "platform": "indeed",
+    "planned_at": "2026-08-27T18:00:00+05:30",
+    "page": 1,
+    "total_pages": 4,
+    "total_fields": 12,
+    "cached_fields": 3,
+    "applibot_fields": 6,
+    "skipped_fields": 2,
+    "prefilled_fields": 1,
+    "ask_user_fields": 0
+  },
+  "expand_actions": [
+    {
+      "section": "Work Experience",
+      "action": "click",
+      "ref": "e45",
+      "count": 2,
+      "reason": "Resume has 3 work experience entries, 1 section already visible"
+    }
+  ],
+  "fields": [
+    {
+      "ref": "e10",
+      "label": "First Name",
+      "type": "text",
+      "required": true,
+      "skippable": false,
+      "value": "Alex",
+      "source": "cache",
+      "section": "Contact Information"
+    },
+    {
+      "ref": "e11",
+      "label": "Last Name",
+      "type": "text",
+      "required": true,
+      "skippable": false,
+      "value": "Mercer",
+      "source": "cache",
+      "section": "Contact Information"
+    },
+    {
+      "ref": "e12",
+      "label": "Email Address",
+      "type": "email",
+      "required": true,
+      "skippable": false,
+      "value": "alex.mercer@example.com",
+      "source": "cache",
+      "section": "Contact Information"
+    },
+    {
+      "ref": "e13",
+      "label": "Phone Number",
+      "type": "tel",
+      "required": true,
+      "skippable": false,
+      "value": "+1 555-010-0000",
+      "source": "applibot",
+      "section": "Contact Information"
+    },
+    {
+      "ref": "e14",
+      "label": "City",
+      "type": "text",
+      "required": false,
+      "skippable": false,
+      "value": "Example City",
+      "source": "prefilled",
+      "section": "Contact Information"
+    },
+    {
+      "ref": "e20",
+      "label": "Resume",
+      "type": "file",
+      "required": true,
+      "skippable": false,
+      "value": "cache/resume.pdf",
+      "source": "applibot",
+      "section": "Resume"
+    },
+    {
+      "ref": "e30",
+      "label": "Most Recent Job Title",
+      "type": "text",
+      "required": true,
+      "skippable": false,
+      "value": "Senior Software Engineer",
+      "source": "applibot",
+      "section": "Work Experience #1"
+    },
+    {
+      "ref": "e31",
+      "label": "Company",
+      "type": "text",
+      "required": true,
+      "skippable": false,
+      "value": "Deep Thought AI",
+      "source": "applibot",
+      "section": "Work Experience #1"
+    },
+    {
+      "ref": "e40",
+      "label": "Are you authorized to work in India?",
+      "type": "radio",
+      "required": true,
+      "skippable": false,
+      "value": "Yes",
+      "options": ["Yes", "No"],
+      "source": "applibot",
+      "section": "Screening Questions"
+    },
+    {
+      "ref": "e41",
+      "label": "How many years of Python experience do you have?",
+      "type": "select",
+      "required": true,
+      "skippable": false,
+      "value": "5+",
+      "options": ["Less than 1", "1-2", "3-4", "5+"],
+      "source": "applibot",
+      "section": "Screening Questions"
+    },
+    {
+      "ref": "e50",
+      "label": "How did you hear about this position?",
+      "type": "select",
+      "required": false,
+      "skippable": true,
+      "skip_reason": "Optional referral field, does not strengthen application",
+      "value": null,
+      "source": "skip",
+      "options": ["Indeed", "Company Website", "LinkedIn", "Referral", "Job Fair", "Other"],
+      "section": "Additional Information"
+    },
+    {
+      "ref": "e51",
+      "label": "Gender (Voluntary)",
+      "type": "radio",
+      "required": false,
+      "skippable": true,
+      "skip_reason": "Voluntary demographic survey, does not affect application",
+      "value": null,
+      "source": "skip",
+      "options": ["Male", "Female", "Non-binary", "Prefer not to say"],
+      "section": "Voluntary Self-Identification"
+    }
+  ]
+}

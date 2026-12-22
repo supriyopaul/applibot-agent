@@ -1,0 +1,116 @@
+{
+  "ats_fingerprints": [
+    {
+      "id": "greenhouse",
+      "name": "Greenhouse",
+      "url_patterns": [
+        "boards.greenhouse.io",
+        "boards-api.greenhouse.io",
+        "job-boards.greenhouse.io",
+        "job-boards.eu.greenhouse.io"
+      ],
+      "host_test": "hostname matches /(^|\\.)greenhouse\\.io$/",
+      "auth_required": false,
+      "form_type": "single-page",
+      "notes": "Public forms. Some embeds use iframes. Google Places autocomplete for location."
+    },
+    {
+      "id": "lever",
+      "name": "Lever",
+      "url_patterns": [
+        "jobs.lever.co"
+      ],
+      "host_test": "hostname === 'jobs.lever.co' || hostname.endsWith('.lever.co')",
+      "auth_required": false,
+      "form_type": "single-page",
+      "notes": "Public forms. hCaptcha intercepts checkbox/radio clicks. Resume parsing auto-fills."
+    },
+    {
+      "id": "ashby",
+      "name": "Ashby",
+      "url_patterns": [
+        "jobs.ashbyhq.com"
+      ],
+      "host_test": "hostname === 'jobs.ashbyhq.com' || hostname.endsWith('.ashbyhq.com')",
+      "auth_required": false,
+      "form_type": "single-page-react",
+      "notes": "React controlled inputs. Location combobox. Email-based candidate dedup per company."
+    },
+    {
+      "id": "workday",
+      "name": "Workday",
+      "url_patterns": [
+        "*.myworkdayjobs.com",
+        "*.myworkdaysite.com"
+      ],
+      "host_test": "hostname.endsWith('.myworkdayjobs.com') || hostname.endsWith('.myworkdaysite.com')",
+      "auth_required": true,
+      "auth_type": "per-instance-account",
+      "form_type": "multi-page-wizard",
+      "notes": "Per-company accounts. Custom dropdowns. Date pickers. Add Another for experience/education."
+    },
+    {
+      "id": "icims",
+      "name": "iCIMS",
+      "url_patterns": [
+        "*.icims.com"
+      ],
+      "host_test": "hostname.endsWith('.icims.com')",
+      "auth_required": false,
+      "form_type": "single-page",
+      "notes": "Often white-labeled. May redirect to employer domain."
+    },
+    {
+      "id": "indeed",
+      "name": "Indeed",
+      "url_patterns": [
+        "indeed.com",
+        "smartapply.indeed.com",
+        "*.indeed.com"
+      ],
+      "host_test": "hostname.endsWith('.indeed.com') || hostname === 'indeed.com'",
+      "auth_required": true,
+      "form_type": "multi-page-react",
+      "notes": "SmartApply multi-step. CDP fallback required. Pre-fills from Indeed profile."
+    },
+    {
+      "id": "bamboohr",
+      "name": "BambooHR",
+      "url_patterns": [
+        "*.bamboohr.com"
+      ],
+      "host_test": "hostname.endsWith('.bamboohr.com')",
+      "auth_required": false,
+      "form_type": "single-page",
+      "notes": "Simpler native HTML forms. Standard Playwright fill works."
+    }
+  ],
+  "white_labeled_ats": [
+    {
+      "id": "successfactors",
+      "name": "SuccessFactors (SAP)",
+      "detection": "Cannot detect from URL. Uses employer's own domain. Ask the user.",
+      "notes": "Uploaded resume can silently diverge from stored profile on re-upload."
+    },
+    {
+      "id": "ukg",
+      "name": "UKG (Ultimate Kronos Group)",
+      "detection": "Cannot detect from URL. Uses employer's own domain.",
+      "notes": "White-labeled career portal."
+    },
+    {
+      "id": "dayforce",
+      "name": "Dayforce (Ceridian)",
+      "detection": "Cannot detect from URL. Uses employer's own domain.",
+      "notes": "White-labeled career portal."
+    },
+    {
+      "id": "workable",
+      "name": "Workable",
+      "url_patterns": ["apply.workable.com", "*.workable.com"],
+      "detection": "Partially detectable from URL.",
+      "notes": "SPA re-renders break form element references between fills."
+    }
+  ],
+  "_source": "Fingerprints derived from career-ops analyze-patterns.mjs detectVendor() and providers/"
+}

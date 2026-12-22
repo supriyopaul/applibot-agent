@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+.venv/
+env/
+venv/
+ENV/
+
+# Configuration with secrets
+config/config.yaml
+*.env
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Playwright & Browser Sessions
+.applibot-agent/
+browser-profiles/
+
+# Skill runtime cache (personal data — keep only .gitkeep and examples)
+.agents/skills/fill-job-application/cache/*
+!.agents/skills/fill-job-application/cache/.gitkeep
+!.agents/skills/fill-job-application/cache/field-answers.json.example
+!.agents/skills/fill-job-application/cache/form-schemas/
+.agents/skills/fill-job-application/cache/form-schemas/*
+!.agents/skills/fill-job-application/cache/form-schemas/.gitkeep
+
+# Scratch scripts and session data (personal/job-specific, not for OSS)
+scratch/
+
+# Personal job search tracker (keep local, commit only job-registry.example.csv)
+job-registry.csv
+*.local.csv
+
+# Gmail OAuth credentials (personal, never commit)
+gmail-creds.json
+gmail-oauth-client.json
+gmail-otp-state.json
+
+# IDE & OS
+.DS_Store
+.vscode/
+.idea/

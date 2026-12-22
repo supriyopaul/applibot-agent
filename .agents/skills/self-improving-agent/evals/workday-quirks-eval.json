@@ -1,0 +1,17 @@
+{
+  "schema_version": "1",
+  "candidate_id": "cand-workday-react-textarea-binding",
+  "name": "Workday ATS React Controls and Deletion Quirks",
+  "scenarios": [
+    {
+      "id": "workday-quirks-regression-and-fixes",
+      "phase": "candidate",
+      "cwd": "../../..",
+      "command": ["node", "--test", "tests/eval_workday_quirks.test.js"],
+      "timeout_ms": 30000,
+      "expect": {
+        "exit_code": 0
+      }
+    }
+  ]
+}

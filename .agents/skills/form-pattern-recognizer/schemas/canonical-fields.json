@@ -1,0 +1,186 @@
+{
+  "canonical_fields": {
+    "first_name": {
+      "variants": ["First Name", "Given Name", "First name *", "Vorname", "Nombre", "Prénom"],
+      "type": "text",
+      "category": "personal"
+    },
+    "last_name": {
+      "variants": ["Last Name", "Family Name", "Surname", "Nachname", "Apellido", "Nom de famille"],
+      "type": "text",
+      "category": "personal"
+    },
+    "full_name": {
+      "variants": ["Full Name", "Name", "Your Name", "Candidate Name", "Full Legal Name"],
+      "type": "text",
+      "category": "personal"
+    },
+    "email": {
+      "variants": ["Email", "Email Address", "E-mail", "Your Email", "Email *", "E-Mail-Adresse"],
+      "type": "email",
+      "category": "personal"
+    },
+    "phone_number": {
+      "variants": ["Phone", "Phone Number", "Mobile Number", "Contact Number", "Telefon", "Cell Phone", "Mobile", "Phone *"],
+      "type": "tel",
+      "category": "personal"
+    },
+    "location": {
+      "variants": ["Location", "City", "Where are you located?", "Current Location", "City, State", "Address", "Standort"],
+      "type": "text",
+      "category": "personal"
+    },
+    "address_line_1": {
+      "variants": ["Address", "Street Address", "Address Line 1", "Straße"],
+      "type": "text",
+      "category": "personal"
+    },
+    "address_line_2": {
+      "variants": ["Address Line 2", "Apt/Suite", "Apartment"],
+      "type": "text",
+      "category": "personal"
+    },
+    "city": {
+      "variants": ["City", "Stadt", "Ciudad", "Ville"],
+      "type": "text",
+      "category": "personal"
+    },
+    "state": {
+      "variants": ["State", "State/Province", "Province", "Region", "Bundesland"],
+      "type": "text",
+      "category": "personal"
+    },
+    "zip_code": {
+      "variants": ["Zip Code", "Postal Code", "ZIP", "Postleitzahl", "Código Postal"],
+      "type": "text",
+      "category": "personal"
+    },
+    "country": {
+      "variants": ["Country", "Country of Residence", "Land", "País"],
+      "type": "select",
+      "category": "personal"
+    },
+    "resume_upload": {
+      "variants": ["Resume", "Resume/CV", "Upload Resume", "Attach CV", "CV", "Lebenslauf", "Upload your resume"],
+      "type": "file",
+      "category": "professional"
+    },
+    "cover_letter": {
+      "variants": ["Cover Letter", "Cover letter (optional)", "Anschreiben", "Carta de presentación", "Lettre de motivation"],
+      "type": "file",
+      "category": "professional"
+    },
+    "linkedin_url": {
+      "variants": ["LinkedIn", "LinkedIn Profile", "LinkedIn URL", "LinkedIn Profile URL"],
+      "type": "url",
+      "category": "professional"
+    },
+    "website_url": {
+      "variants": ["Website", "Portfolio", "Personal Website", "Portfolio URL", "Website URL"],
+      "type": "url",
+      "category": "professional"
+    },
+    "github_url": {
+      "variants": ["GitHub", "GitHub Profile", "GitHub URL"],
+      "type": "url",
+      "category": "professional"
+    },
+    "work_authorization": {
+      "variants": [
+        "Are you authorized to work in",
+        "Work Authorization",
+        "Do you require sponsorship",
+        "Are you legally authorized to work",
+        "Will you now or in the future require sponsorship",
+        "Authorized to work",
+        "Work Permit"
+      ],
+      "type": "radio",
+      "category": "screening",
+      "needs_confirmation": true
+    },
+    "visa_sponsorship": {
+      "variants": [
+        "Do you require visa sponsorship",
+        "Will you require sponsorship",
+        "Visa sponsorship needed",
+        "Do you need visa sponsorship"
+      ],
+      "type": "radio",
+      "category": "screening",
+      "needs_confirmation": true
+    },
+    "total_experience": {
+      "variants": ["Years of experience", "Total experience", "How many years", "Professional experience (years)", "Total Work Experience"],
+      "type": "number",
+      "category": "professional"
+    },
+    "current_company": {
+      "variants": ["Current Company", "Current Employer", "Present Company", "Most Recent Employer"],
+      "type": "text",
+      "category": "professional"
+    },
+    "current_title": {
+      "variants": ["Current Title", "Current Job Title", "Present Designation", "Current Role", "Job Title"],
+      "type": "text",
+      "category": "professional"
+    },
+    "salary_expectation": {
+      "variants": ["Expected Salary", "Salary Expectation", "Desired Compensation", "Salary Requirements", "Expected CTC", "What is your expected salary"],
+      "type": "text",
+      "category": "compensation",
+      "needs_confirmation": true
+    },
+    "current_salary": {
+      "variants": ["Current Salary", "Current CTC", "Current Compensation", "Present Salary"],
+      "type": "text",
+      "category": "compensation",
+      "needs_confirmation": true
+    },
+    "notice_period": {
+      "variants": ["Notice Period", "How much notice do you need", "Availability", "When can you start", "Earliest start date"],
+      "type": "text",
+      "category": "preference"
+    },
+    "willing_to_relocate": {
+      "variants": ["Are you willing to relocate", "Willing to relocate", "Open to relocation", "Would you relocate"],
+      "type": "radio",
+      "category": "preference"
+    },
+    "referral_source": {
+      "variants": ["How did you hear about us", "How did you find this job", "Referral source", "Where did you hear about this position"],
+      "type": "select",
+      "category": "preference",
+      "typically_skippable": true
+    },
+    "gender": {
+      "variants": ["Gender", "Gender Identity", "What is your gender"],
+      "type": "select",
+      "category": "demographic",
+      "needs_confirmation": true,
+      "typically_skippable": true
+    },
+    "ethnicity": {
+      "variants": ["Race", "Ethnicity", "Race/Ethnicity", "Racial or ethnic identification"],
+      "type": "select",
+      "category": "demographic",
+      "needs_confirmation": true,
+      "typically_skippable": true
+    },
+    "veteran_status": {
+      "variants": ["Veteran Status", "Are you a veteran", "Protected Veteran"],
+      "type": "select",
+      "category": "demographic",
+      "needs_confirmation": true,
+      "typically_skippable": true
+    },
+    "disability_status": {
+      "variants": ["Disability", "Do you have a disability", "Voluntary Self-Identification of Disability"],
+      "type": "select",
+      "category": "demographic",
+      "needs_confirmation": true,
+      "typically_skippable": true
+    }
+  },
+  "_notes": "Canonical field vocabulary for normalizing across ATS platforms. Fields with needs_confirmation=true are never auto-answered without user consent."
+}

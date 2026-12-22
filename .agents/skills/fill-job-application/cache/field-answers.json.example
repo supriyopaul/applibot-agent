@@ -1,0 +1,13 @@
+{
+  "_comment": "This file is auto-populated by the evaluator after each verified form fill. Copy to field-answers.json to start. Personal data — do NOT commit field-answers.json.",
+  "_schema": {
+    "field_key": {
+      "field_label": "The exact label text from the form",
+      "value": "The verified answer",
+      "source": "applibot | ask_user | memory",
+      "last_used": "ISO-8601 timestamp",
+      "use_count": 0,
+      "verified": true
+    }
+  }
+}
